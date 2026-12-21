@@ -4,19 +4,24 @@ A practical, modular skill library for professional video editing, motion design
 
 ## What this repository is
 
+Skills use GitHub Copilot's repository-level Agent Skills convention: `.github/skills/<skill-name>/SKILL.md`.
+
 This repository contains reusable **SKILL.md** guides designed to help an AI assistant or editor plan, execute, review, and deliver high-quality video projects. The skills emphasize production-ready decisions rather than generic creative advice.
 
 ## Skill library
 
 | Skill | Use it for |
 |---|---|
-| [Editing & Storytelling](skills/video-editing/SKILL.md) | Narrative structure, pacing, timeline workflow, short-form and long-form edits |
-| [Motion Graphics & VFX](skills/motion-graphics-vfx/SKILL.md) | After Effects, typography, compositing, tracking, animation systems |
-| [Color Grading](skills/color-grading/SKILL.md) | Color management, correction, look development, shot matching |
-| [Sound Design](skills/sound-design/SKILL.md) | Dialogue, music, ambience, Foley, effects, mixing |
-| [AI Video Production](skills/ai-video-production/SKILL.md) | Image/video prompting, storyboards, shot continuity, generated footage |
-| [Delivery & Quality Control](skills/delivery-qc/SKILL.md) | Export settings, platform versions, QC, handoff and archiving |
-| [Creative Direction](skills/creative-direction/SKILL.md) | Brief interpretation, concepts, scripts, visual references and review |
+| [Editing & Storytelling](.github/skills/video-editing/SKILL.md) | Narrative structure, pacing, timeline workflow, short-form and long-form edits |
+| [Motion Graphics & VFX](.github/skills/motion-graphics-vfx/SKILL.md) | After Effects, typography, compositing, tracking, animation systems |
+| [Color Grading](.github/skills/color-grading/SKILL.md) | Color management, correction, look development, shot matching |
+| [Sound Design](.github/skills/sound-design/SKILL.md) | Dialogue, music, ambience, Foley, effects, mixing |
+| [AI Video Production](.github/skills/ai-video-production/SKILL.md) | Image/video prompting, storyboards, shot continuity, generated footage |
+| [Delivery & Quality Control](.github/skills/delivery-qc/SKILL.md) | Export settings, platform versions, QC, handoff and archiving |
+| [Creative Direction](.github/skills/creative-direction/SKILL.md) | Brief interpretation, concepts, scripts, visual references and review |
+| [Adobe Premiere Pro](.github/skills/adobe-premiere-pro/SKILL.md) | Premiere Pro editing, captions, audio, and export |
+| [Adobe After Effects](.github/skills/adobe-after-effects/SKILL.md) | Animation, compositing, tracking, and rendering |
+| [Cinematography & Storyboarding](.github/skills/cinematography-storyboarding/SKILL.md) | Shot design, camera language, lighting, and storyboards |
 
 ## Recommended workflow
 
